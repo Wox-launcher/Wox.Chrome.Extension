@@ -1,20 +1,20 @@
 {
-  "manifest_version": 3,
-  "name": "Wox",
-  "description": "Extends the web features of Wox",
-  "version": "1.0.3",
-  "action": {
-    "default_icon": "icon.png",
-    "default_popup": "popup.html"
-  },
-  "background": {
-    "service_worker": "js/background.js"
-  },
-  "permissions": [
-    "storage",
-    "tabs"
-  ],
-  "host_permissions": [
-    "<all_urls>"
-  ]
+    "manifest_version": 3,
+    "name": "Wox",
+    "description": "Extends the web features of Wox",
+    "version": "1.1.0",
+    "action": {
+        "default_icon": "icon.png",
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "js/background.js"
+    },
+    "permissions": [
+        "nativeMessaging",
+        "alarms",
+        "tabs"
+    ],
+    "minimum_chrome_version": "105",
+    "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAndtMob9XPQoNtQWGbXeaKxRTEHcVj0jpEBS4W/C59Znc5mA58jNxqvW9bVggvbo6axCD3afuC0ethi4Ic78Lv3myUNL8JZs0xwYKw0AQmn6x4DbPFt1Z4RyfNIL0ZqlVgr0IuC6/A3RrdMeO6mOavVo1vgRsn/FbG5Ypb51Z4GUpSFBxzAHnVwqhcK91f3C+5kORCsmEHH2bv1eC+hvKh9JXSORYq+j47sExLq6FbQq+Dy9YExfZhj9J8iS0+bJ6DjzsfNvKYtmyF2vmrTrpLuHBhwq7y1Xd1lsXrYOv5VPZ5wgQNa+RzMPaVUHC4Co/0IgAAJp8aiRFP+Nvq3MCXQIDAQAB"
 }

@@ -1,17 +1,13 @@
-# Wox chrome extension
+# Wox Chrome extension
 
-After install this chrome extension, you can search opened tabs and switch to it from Wox.
+Search open tabs in [Wox](https://github.com/Wox-launcher/Wox) and switch to them with Enter.
 
-![screenshot](assets/screenshot.png)
+1. Install the [official extension](https://chromewebstore.google.com/detail/wox/bjbkdpjdnagiongdfemjhepkkglnailh) and a desktop Wox release with native browser integration.
+2. In Wox’s Browser plugin settings, enable **Connect browser extensions**.
+3. Type `browser` followed by a tab title or URL in Wox.
 
-# Install
+The background extension connects through Native Messaging and automatically retries when Wox starts later or restarts. Open the popup to check its status or retry immediately.
 
-## 1. Chrome Extension Store
+## Local build
 
-[Chrome Extension Store](https://chromewebstore.google.com/detail/wox/bjbkdpjdnagiongdfemjhepkkglnailh?hl=zh-CN&authuser=0) (Recommand)
-
-## 2. Manual
-
-1. Download from release and unzip it.
-2. Open Chrome, go to `chrome://extensions/` and enable `Developer mode`.
-3. Click `Load unpacked` and select the unzipped folder.
+Run `npm ci` and `npm run build`. In `chrome://extensions`, enable Developer mode and load the `dist` directory as an unpacked extension.

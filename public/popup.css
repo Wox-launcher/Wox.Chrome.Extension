@@ -1,0 +1,87 @@
+:root {
+    color-scheme: dark;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    color: #f4f5f8;
+    background-color: #181920;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    width: 332px;
+}
+
+.panel {
+    padding: 18px;
+    background: radial-gradient(ellipse at top left, #252c40, transparent 58%), #181920;
+}
+
+.header, .brand, .badge {
+    display: flex;
+    align-items: center;
+}
+
+.header {
+    justify-content: space-between;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ffffff14;
+}
+
+.brand { gap: 10px; }
+.logo { width: 32px; height: 32px; border-radius: 9px; }
+.title { font-size: 15px; font-weight: 650; }
+.subtitle { margin-top: 2px; font-size: 11px; color: #a0a6b6; }
+
+.badge {
+    --indicator: #ff8585;
+    gap: 8px;
+    padding: 4px 10px;
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+    color: #e3e5ec;
+    background-color: #ffffff08;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.is-online {
+    --indicator: #3dd68c;
+    background-color: #3dd68c19;
+    border-color: #3dd68c42;
+}
+.is-connecting {
+    --indicator: #f5c14a;
+    background-color: #f5c14a19;
+    border-color: #f5c14a42;
+}
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--indicator);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--indicator) 18%, transparent);
+}
+
+.status {
+    margin: 14px 0 0;
+    line-height: 1.5;
+    font-size: 12px;
+    color: #c4cad8;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 8px;
+    border: 0;
+    border-radius: 9px;
+    background-color: #4c77ce;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn:hover { background-color: #416aba; }
+.btn:focus-visible { outline: 2px solid white; outline-offset: 2px; }
