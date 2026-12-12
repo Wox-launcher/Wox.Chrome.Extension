@@ -3,11 +3,16 @@
   "version": "1.0.0",
   "description": "Wox extension",
   "main": "index.js",
+  "engines": {
+    "node": ">=22.15.0"
+  },
   "scripts": {
     "watch": "webpack --config webpack/webpack.dev.js --watch",
     "build": "webpack --config webpack/webpack.prod.js",
-    "clean": "rimraf dist",
-    "package": "rimraf wox-chrome-extension.zip && node scripts/package.mjs",
+    "test": "node --test",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "clean:zip": "node -e \"require('node:fs').rmSync('wox-chrome-extension.zip', { force: true })\"",
+    "package": "npm run clean:zip && node scripts/package.mjs",
     "style": "prettier --write \"src/**/*.{ts,tsx}\""
   },
   "author": "",
@@ -17,16 +22,13 @@
     "url": "https://github.com/Wox-launcher/Wox.Chrome.Extension.git"
   },
   "devDependencies": {
-    "@types/chrome": "0.0.268",
-    "copy-webpack-plugin": "^12.0.2",
-    "glob": "^10.3.15",
-    "jest": "^29.7.0",
-    "prettier": "^3.2.5",
-    "rimraf": "^5.0.7",
-    "ts-loader": "^9.5.1",
-    "typescript": "^5.4.5",
-    "webpack": "^5.91.0",
-    "webpack-cli": "^5.1.4",
-    "webpack-merge": "^5.10.0"
+    "@types/chrome": "0.3.10",
+    "copy-webpack-plugin": "^14.0.0",
+    "prettier": "^3.10.2",
+    "ts-loader": "^9.6.2",
+    "typescript": "^5.9.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-merge": "^6.0.1"
   }
 }

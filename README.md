@@ -10,4 +10,4 @@ The background extension connects through Native Messaging and automatically ret
 
 ## Local build
 
-Run `npm ci` and `npm run build`. In `chrome://extensions`, enable Developer mode and load the `dist` directory as an unpacked extension.
+With Node.js 22.15 or later, run `npm ci`, `npm test`, and `npm run build`. In `chrome://extensions`, enable Developer mode and load the `dist` directory as an unpacked extension.
